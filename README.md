@@ -1,0 +1,35 @@
+# Low Water
+
+Twice a day the sea goes away. Be ready when it comes back.
+
+This is not a game yet but a place to try its water. The water is worked out live: it finds its own way over the sand, lifts the boat and fills every groove you draw. The tide comes and goes by itself, about three minutes each way.
+
+**Play: https://roygbiv36.github.io/low-water/**
+
+| | Keyboard and mouse | Controller | Touch |
+|---|---|---|---|
+| Walk, run | W A S D, Shift | Left stick | Left thumb |
+| Look round | Mouse | Right stick | Right thumb |
+| Draw a groove, open the gate, pull the rope | Left button, Space or E | A | The button |
+| Push sand up | Right button or Q | | |
+
+This repo holds only the finished build.
+
+Who recorded the sounds, and under which licence: [CREDITS.md](CREDITS.md).
+
+## The Game Channel
+
+This is one of the games on the **[Game Channel](https://roygbiv36.github.io/game-channel/)**, one page that always loads the newest build of every game and works with a controller, a keyboard or a touch screen ([its repo](https://github.com/roygbiv36/game-channel)).
+
+| | | Page | Repo |
+|---|---|---|---|
+| **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
+| **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Three of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
+| **Distant Cousins** | A small fish, seven eggs and a clay bowl in a forgotten back yard. A first look, about a minute long | [Play](https://roygbiv36.github.io/distant-cousins/) | [distant-cousins](https://github.com/roygbiv36/distant-cousins) |
+| **Low Water** (this one) | The tide comes in over real sand, and you can dig in its way. A place to try the water, not a game yet | [Play](https://roygbiv36.github.io/low-water/) | [low-water](https://github.com/roygbiv36/low-water) |
+| **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
+| **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
+| **Tilled** | A farming strategy board game with a 3D board | [Play](https://roygbiv36.github.io/tilled/) | [tilled](https://github.com/roygbiv36/tilled) |
+| **Loose Ends** | A paper octopus with her string cut, and eight islands to tie back together | [Play](https://roygbiv36.github.io/loose-ends/) | [loose-ends](https://github.com/roygbiv36/loose-ends) |
+| **The Lamp-Lighting Machine** | An animated old-time machine that lights one lamp | [Watch](https://roygbiv36.github.io/rube-goldberg/) | [rube-goldberg](https://github.com/roygbiv36/rube-goldberg) |
+| **Game Channel** | All of them on one page | [Open](https://roygbiv36.github.io/game-channel/) | [game-channel](https://github.com/roygbiv36/game-channel) |
