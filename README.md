@@ -8,10 +8,10 @@ This is not a game yet but a place to try its water. The water is worked out liv
 
 | | Keyboard and mouse | Controller | Touch |
 |---|---|---|---|
-| Walk, run | W A S D, Shift | Left stick | Left thumb |
+| Walk, run | W A S D, Shift | Left stick, B | Left thumb |
 | Look round | Mouse | Right stick | Right thumb |
-| Draw a groove, open the gate, pull the rope | Left button, Space or E | A | The button |
-| Push sand up | Right button or Q | | |
+| Draw a groove, open the gate, pull the rope | Left button, Space or E | A | Pink shell |
+| Push sand up | Right button or Q | X | Pale shell |
 
 This repo holds only the finished build.
 
