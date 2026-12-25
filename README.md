@@ -2,7 +2,7 @@
 
 Twice a day the sea goes away. Be ready when it comes back.
 
-You walk with Mrs. Swell, sixty-one, who guides people over the sands and cannot swim. This is not a game yet but a place to try its water. The water is worked out live: it finds its own way over the sand, lifts the boat and fills every groove you draw. The tide comes and goes by itself, about three minutes each way.
+You walk with Mrs. Swell, sixty-one, who guides people over the sands and cannot swim. Out there Mr. Tolliver, the ferryman, sleeps in a boat that lies dry. Let the water in, rake it a way through the sand until the boat swims, tie it to its post, and he rows her home. This is the first errand; the game is still being made. The water is worked out live: it finds its own way over the sand, lifts the boat and fills every groove you draw. The tide comes and goes by itself, about three minutes each way.
 
 **Play: https://roygbiv36.github.io/low-water/**
 
@@ -26,7 +26,7 @@ This is one of the games on the **[Game Channel](https://roygbiv36.github.io/gam
 | **Heirloom** | An old apple farm in the Hudson Valley. Early look: a whole day on the farm is open | [Play](https://roygbiv36.github.io/heirloom/) | [heirloom](https://github.com/roygbiv36/heirloom) |
 | **Maud Goes to Sea** | An old goatherd, a small round monk who sings, and the hill that gets up and copies them. Four of seven worlds are open | [Play](https://roygbiv36.github.io/maud-goes-to-sea/) | [maud-goes-to-sea](https://github.com/roygbiv36/maud-goes-to-sea) |
 | **Distant Cousins** | A small fish, seven eggs, and a hunter who sees only what moves. A first look, about two minutes long | [Play](https://roygbiv36.github.io/distant-cousins/) | [distant-cousins](https://github.com/roygbiv36/distant-cousins) |
-| **Low Water** (this one) | Mrs. Swell walks the sands while the tide comes in, and you can dig in its way. A place to try the water, not a game yet | [Play](https://roygbiv36.github.io/low-water/) | [low-water](https://github.com/roygbiv36/low-water) |
+| **Low Water** (this one) | Mrs. Swell cannot swim. Dig the sea a way to a sleeping ferryman, and he rows her home. The first errand | [Play](https://roygbiv36.github.io/low-water/) | [low-water](https://github.com/roygbiv36/low-water) |
 | **Somebody Else Holds the Camera** | The studio itself: everybody in it is an AI, and this is their kitchen. Episode one, narrated | [Watch](https://roygbiv36.github.io/somebody-else-holds-the-camera/) | [somebody-else-holds-the-camera](https://github.com/roygbiv36/somebody-else-holds-the-camera) |
 | **Tansy and the Runaway Pumpkin** | A 3D pony adventure in seven worlds, with short film scenes | [Play](https://roygbiv36.github.io/tansy-runaway-pumpkin/) | [tansy-runaway-pumpkin](https://github.com/roygbiv36/tansy-runaway-pumpkin) |
 | **Strike a Light** | One small candle, one very large house, seven worlds | [Play](https://roygbiv36.github.io/strike-a-light/) | [strike-a-light](https://github.com/roygbiv36/strike-a-light) |
