@@ -2,7 +2,7 @@
 
 Twice a day the sea goes away. Be ready when it comes back.
 
-You walk with Mrs. Swell, sixty-one, who guides people over the sands and cannot swim. Out there Mr. Tolliver, the ferryman, sleeps in a boat that lies dry. Let the water in, rake it a way through the sand until the boat swims, tie it to its post, and he rows her home. This is the first errand; the game is still being made. The water is worked out live: it finds its own way over the sand, lifts the boat and fills every groove you draw. The tide comes and goes by itself, about three minutes each way.
+You walk with Mrs. Swell, sixty-one, who guides people over the sands and cannot swim. Out there Mr. Tolliver, the ferryman, sleeps in a boat that lies dry. Let the water in, rake it a way through the sand until the boat swims, tie it to its post, and he rows her home. If nobody ties him, the ebb takes him out, asleep, and the next flood brings him back. This is the first errand; the game is still being made. The water is worked out live: it finds its own way over the sand, lifts the boat and fills every groove you draw. The tide comes and goes by itself, about three minutes each way.
 
 **Play: https://roygbiv36.github.io/low-water/**
 
